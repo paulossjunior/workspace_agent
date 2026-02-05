@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test results
+TestResults/
+
+# Node
+node_modules/
+dist/
+.output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
